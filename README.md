@@ -1,4 +1,4 @@
-# FindIt — Smart Campus Lost & Found Portal
+﻿# FindIt — Smart Campus Lost & Found Portal
 
 FindIt is a full-stack campus lost-and-found web application built with React, Vite, FastAPI, SQLAlchemy, and PostgreSQL. It allows students and staff to report lost or found belongings, search and filter active listings, view deterministic potential matches, and submit private ownership claims reviewed by campus administrators.
 
@@ -57,6 +57,10 @@ findit/
 ├── LICENSE
 └── README.md
 ```
+
+## Repository
+
+GitHub: https://github.com/adityashukla21012006-afk/findit-campus-lost-found
 
 ## Quick Start (Docker Compose)
 
