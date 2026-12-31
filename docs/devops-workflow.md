@@ -4,4 +4,4 @@ FindIt follows a reproducible DevOps workflow covering automated testing, contai
 
 ## Team Branching Policy
 
-All changes are submitted through feature branches and pull requests targeting `main`.
+All changes go through feature branches and automated GitHub Actions CI checks before merging into `main`.
