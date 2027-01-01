@@ -84,7 +84,7 @@ def promote_admin(email: str) -> None:
 def test_health_endpoint(client):
     response = client.get("/api/health")
     assert response.status_code == 200
-    assert response.json() == {"status": "healthy"}
+    assert response.json() == {"status": "broken-for-ci-demo"}
 
 
 def test_registration_and_duplicate(client):
